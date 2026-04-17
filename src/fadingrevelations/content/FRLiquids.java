@@ -35,7 +35,7 @@ public class FRLiquids{
                 moveThroughBlocks = true;
             }};
 
-            neutronFluid = new Liquid("neutrun-fluid", Color.valueOf("e9e9e9")){{
+            neutronFluid = new Liquid("neutron-fluid", Color.valueOf("e9e9e9")){{
                 localizedName = "Neutron Fluid";
                 description = "A highly potent coolant created by mixing oil, cryofluid and living steel liquid.";
                 coolant = true;

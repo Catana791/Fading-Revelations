@@ -1,5 +1,8 @@
 package fadingrevelations.content;
 
+import java.awt.desktop.AppEvent;
+import java.io.ObjectInputFilter;
+
 import arc.graphics.Color;
 import mindustry.content.Fx;
 import mindustry.content.StatusEffects;
@@ -85,6 +88,56 @@ public class FREffects {
                 reloadMultiplier = 0.8f;
                 alwaysUnlocked = true;
                 speedMultiplier = 0.8f;
+            }};
+
+            mediumDownraft = new StatusEffect("medium-downraft"){{
+                localizedName = "Medium Downraft";
+                speedMultiplier = 0.7f;
+                alwaysUnlocked = true;
+                effect = Fx.none;
+            }};
+
+            minimalDownraft = new StatusEffect("minimal-downraft"){{
+                localizedName = "Minimal Downraft";
+                speedMultiplier = 0.9f;
+                alwaysUnlocked = true;
+                effect = Fx.none;
+            }};
+
+            neutronFrozen = new StatusEffect("neutron-frozen"){{
+                localizedName = "Neutron Frozen";
+                alwaysUnlocked = true;
+                speedMultiplier = 0.4f;
+                reloadMultiplier = 0.7f;
+                damage = 0.1f;
+            }};
+
+            polymorphousBuilding = new StatusEffect("polymorphous-building"){{
+                localizedName = "Polymorphous Building";
+                buildSpeedMultiplier = 1.2f;
+            }};
+
+            powerfulDownraft = new StatusEffect("powerful-downraft"){{
+                localizedName = "Powerful Downraft";
+                speedMultiplier = 0.6f;
+                alwaysUnlocked = true;
+                effect = Fx.none;
+            }};
+
+            radiated = new StatusEffect("radiated"){{
+                localizedName = "Radiated";
+                damage = 0.125f;
+                permanent = true;
+                alwaysUnlocked = true;
+                speedMultiplier = 0.9f;
+                reloadMultiplier = 0.9f;
+                healthMultiplier = 0.9f;
+                effect = new ParticleEffect(){{
+                    particles = 8;
+                    colorFrom = Color.valueOf("30af1f");
+                    colorTo = Color.valueOf("328926");
+                    interp = Interp.circleOut;
+                }};
             }};
         }
 }
