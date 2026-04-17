@@ -139,5 +139,24 @@ public class FREffects {
                     interp = Interp.circleOut;
                 }};
             }};
+
+            shockslowed = new StatusEffect("shockslowed"){{
+                localizedName = "Shock-Slowed";
+                speedMultiplier = 0.3f;
+                alwaysUnlocked = true;
+            }};
+
+            slightDownraft = new StatusEffect("slight-downraft"){{
+                localizedName = "Slight Downraft";
+                speedMultiplier = 0.8f;
+                alwaysUnlocked = true;
+                effect = Fx.none;
+            }};
+
+            superHastened = new StatusEffect("super-hastened"){{
+                localizedName = "Super Hastened";
+                reloadMultiplier = 2.2f;
+                alwaysUnlocked = true;
+            }};
         }
 }
