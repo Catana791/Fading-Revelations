@@ -34,7 +34,7 @@
       "range": 240,
       "reload": 12,
       "rotateSpeed": 1.2,
-      "status": "fadingrevelations-construction-shock",
+      "status": "fadingrevelations-efficiency-drop",
       "statusDuration": 360,
       "targetAir": true,
       "targetGround": true,

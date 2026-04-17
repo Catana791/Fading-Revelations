@@ -1,8 +1,5 @@
 package fadingrevelations.content;
 
-import java.awt.desktop.AppEvent;
-import java.io.ObjectInputFilter;
-
 import arc.graphics.Color;
 import mindustry.content.Fx;
 import mindustry.content.StatusEffects;
