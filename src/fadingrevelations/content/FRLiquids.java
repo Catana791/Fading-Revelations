@@ -1,7 +1,6 @@
 package fadingrevelations.content;
 
 import arc.graphics.Color;
-import mindustry.type.CellLiquid;
 import mindustry.type.Liquid;
 
 public class FRLiquids{

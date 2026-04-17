@@ -1,35 +1,23 @@
-package fadingrevelations.content.units;
+package fadingrevelations.content;
 
-import arc.audio.Sound;
-import fadingrevelations.content.FREffects;
-import mindustry.content.UnitTypes;
-import mindustry.entities.abilities.SpawnDeathAbility;
+import fadingrevelations.content.units.FRMissiles;
 import mindustry.entities.bullet.BasicBulletType;
 import mindustry.entities.bullet.BulletType;
+import mindustry.entities.bullet.MissileBulletType;
 import mindustry.entities.effect.ParticleEffect;
-import mindustry.gen.PayloadUnit;
-import mindustry.type.UnitType;
+import mindustry.entities.pattern.ShootSpread;
 import mindustry.type.Weapon;
 
-public class CulisetaUnit {
-    public static UnitType culiseta;
+public class FRWeapons{
+    public static Weapon
+        culisetaMainRailgun,
+        pointDefenceMount,
+        largeOrb,
+        tinyStarter,
+        culisetaRotor;
 
-    public static void load(){
-        
-        culiseta = new UnitType("culiseta"){{
-            constructor = PayloadUnit::create;
-            localizedName = "[orange]Culiseta";
-            description = "Equipped with fragging bombs, targetable missiles, railguns, and more. Manufactures assault and siege units on board to deploy upon destruction. Rotor deals damage to nearby targets.";
-            flying = true;
-            engineSize = 0;
-            lowAltitude = true;
-            health = 16500;
-            armor = 3;
-            range = 270;
-            speed = 1;
-            hitSize = 64;
-            strafePenalty = 1;
-            weapons.add(new Weapon(){{
+        public static void load(){
+            culisetaRotor = new Weapon() {{
                 x = 0; y = 0;
                 shootX = 0;
                 shootY = 0;
@@ -62,24 +50,49 @@ public class CulisetaUnit {
                        layer = 95.1f; 
                     }};
                 }};
-            }});
+            }};
 
-            weapons.add(new Weapon(){{
+            largeOrb = new Weapon(){{
                 x = 0; y = 0;
                 reload = 180;
                 mirror = false;
+                rotate = false;
                 //shootSound =
+                shootCone = 60;
                 bullet = new BasicBulletType(3f, 425f){{
+                    //smokeEffect =
+                    //smokeEffect =  
+                    lifetime = 90;
+                    pierce = true;
+                    pierceBuilding = true;
+                    hitSize = 32;
+                    knockback = -10;
                     width = 32f; height = 32f;
                     sprite = "large-orb";
                     lightning = 4;
+                    lightningLength = 9;
                     lightningDamage = 20f;
                     //hitEffect = 
                 }};
-            }});
+            }};
 
-            abilities.add(new SpawnDeathAbility(UnitTypes.dagger, 8, 45f));
+            tinyStarter = new Weapon(){{
+                x = 0; y = 0;
+                rotate = false;
+                mirror = false;
+                reload = 153;
+                //shootSound = missileLaunch;
+                shoot = new ShootSpread(){{
+                    shots = 4;
+                    spread = 20;
+                    shotDelay = 6;
+                }};
 
-        }};
-    }
+                bullet = new MissileBulletType(){{
+                    spawnUnit = FRMissiles.tinyMissle4;
+                    instantDisappear = true;
+                    damage = 0;
+                }};
+            }};
+        }
 }

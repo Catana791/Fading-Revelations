@@ -1,11 +1,11 @@
 package fadingrevelations.content;
 
 import arc.graphics.Color;
+import arc.math.Interp;
 import mindustry.content.Fx;
 import mindustry.content.StatusEffects;
 import mindustry.entities.effect.ParticleEffect;
 import mindustry.type.StatusEffect;
-import arc.math.Interp;
 
 public class FREffects {
 
