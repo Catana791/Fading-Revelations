@@ -1,0 +1,38 @@
+apply plugin: "java"
+
+version = '2.3.2'
+
+sourceSets.main.java.srcDirs = ['src']
+
+repositories {
+    mavenCentral()
+    maven { url "https://raw.githubusercontent.com/Zelaux/MindustryRepo/master/repository" }
+    maven { url 'https://www.jitpack.io' }
+}
+
+allprojects {
+    tasks.withType(JavaCompile).configureEach {
+        options.compilerArgs.addAll(['--release', '8'])
+    }
+}
+
+dependencies {
+    compileOnly "com.github.Anuken.Arc:arc-core:v146"
+    compileOnly "com.github.Anuken.Mindustry:core:v146"
+}
+
+jar {
+    archiveFileName = "FadingRevelations.jar"
+    
+    from {
+        configurations.runtimeClasspath.collect { it.isDirectory() ? it : zipTree(it) }
+    }
+
+    from(projectDir) {
+        include "mod.hjson"
+    }
+
+    from("assets/") {
+        include "**"
+    }
+}
