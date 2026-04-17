@@ -5,7 +5,7 @@ import mindustry.content.Fx;
 import mindustry.content.StatusEffects;
 import mindustry.entities.effect.ParticleEffect;
 import mindustry.type.StatusEffect;
-import  arc.math.Interp;
+import arc.math.Interp;
 
 public class FREffects {
 
@@ -76,6 +76,15 @@ public class FREffects {
                     interp = Interp.pow10Out;
                     sizeInterp = Interp.pow10Out;
                 }};
+            }};
+
+            japonicaWeakened = new StatusEffect("japonica-weakened"){{
+                localizedName = "Japonica Weakened";
+                buildSpeedMultiplier = 0.8f;
+                damageMultiplier = 0.8f;
+                reloadMultiplier = 0.8f;
+                alwaysUnlocked = true;
+                speedMultiplier = 0.8f;
             }};
         }
 }
