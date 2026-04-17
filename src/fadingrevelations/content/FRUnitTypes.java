@@ -3,6 +3,7 @@ package  fadingrevelations.content;
 import arc.audio.Sound;
 import arc.graphics.*;
 import arc.math.Interp;
+import fadingrevelations.content.units.CulisetaUnit;
 
 import static mindustry.Vars.*;
 import mindustry.entities.bullet.ExplosionBulletType;
@@ -29,6 +30,7 @@ public class FRUnitTypes {
         tinyMissle4;
 
         public static void load(){
+            CulisetaUnit.load();
             nukeMissle = new MissileUnitType("nuke-missle"){{
                 flying = true;
                 speed = 7;
