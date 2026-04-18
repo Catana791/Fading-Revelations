@@ -89,7 +89,7 @@ public class FRMissiles {
                     reload = 1;
                     shootOnDeath = true;
                     shake = 9;
-                    bullet = new ExplosionBulletType(2200f, 70){{
+                    bullet = new ExplosionBulletType(2200f, 70f){{
                         hitColor = Color.valueOf("f19583");
                         collidesAir = true;
                         collidesGround = false;
@@ -131,6 +131,25 @@ public class FRMissiles {
 
             tinyMissle = new MissileUnitType("tiny-missle"){{
                 flying = true;
+                speed = 6;
+                lifetime = 60;
+                trailColor = Color.valueOf("ffaa5f");
+                trailLength = 10;
+                drawCell = false;
+                weapons.add(new Weapon(){{
+                    shootCone = 360;
+                    mirror = false;
+                    reload = 1;
+                    shootOnDeath = true;
+                    shake = 1;
+                    bullet = new ExplosionBulletType(180f, 32f){{
+                        ammoMultiplier = 7;
+                    }};
+                }});
+            }};
+
+            tinyMissle2 = new MissileUnitType("tiny-missle-2"){{
+                flying = true;
                 speed = 7;
                 lifetime = 60;
                 trailColor = Color.valueOf("cbd97f");
@@ -142,8 +161,27 @@ public class FRMissiles {
                     reload = 1;
                     shootOnDeath = true;
                     shake = 2;
-                    bullet = new ExplosionBulletType(360f, 32f){{
+                    bullet = new ExplosionBulletType(180f, 32f){{
                         ammoMultiplier = 12;
+                    }};
+                }});
+            }};
+
+            tinyMissle3 = new MissileUnitType("tiny-missle-3"){{
+                flying = true;
+                speed = 6;
+                lifetime = 60;
+                trailColor = Color.valueOf("cbd97f");
+                trailLength = 11;
+                drawCell = false;
+                weapons.add(new Weapon(){{
+                    shootCone = 360;
+                    mirror = false;
+                    reload = 1;
+                    shootOnDeath = true;
+                    shake = 1;
+                    bullet = new ExplosionBulletType(220f, 32f){{
+                        ammoMultiplier = 10;
                     }};
                 }});
             }};
