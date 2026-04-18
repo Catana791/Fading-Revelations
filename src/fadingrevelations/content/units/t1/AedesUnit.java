@@ -21,7 +21,6 @@ public class AedesUnit{
             speed = 1;
             strafePenalty = 1;
             weapons.add(FRWeapons.culisetaRotor);
-            weapons.add(FRWeapons.culisetaMainRailgun);
         }};
     }
 }

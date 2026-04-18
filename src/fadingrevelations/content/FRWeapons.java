@@ -102,7 +102,7 @@ public class FRWeapons{
                 }};
 
                 bullet = new MissileBulletType(){{
-                    spawnUnit = FRMissiles.tinyMissle4;
+                    spawnUnit = FRMissiles.tinyMissile4;
                     instantDisappear = true;
                     damage = 0;
                 }};

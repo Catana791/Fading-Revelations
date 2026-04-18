@@ -15,17 +15,17 @@ import mindustry.type.unit.MissileUnitType;
 
 public class FRMissiles {
     public static UnitType
-        nukeMissle,
-        phaseMissle,
-        plastMissle,
-        surgeMissle,
-        tinyMissle,
-        tinyMissle2,
-        tinyMissle3,
-        tinyMissle4;
+        nukeMissile,
+        phaseMissile,
+        plastMissile,
+        surgeMissile,
+        tinyMissile,
+        tinyMissile2,
+        tinyMissile3,
+        tinyMissile4;
 
         public static void load(){
-            nukeMissle = new MissileUnitType("nuke-missle"){{
+            nukeMissile = new MissileUnitType("nuke-missile"){{
                 flying = true;
                 speed = 7;
                 lifetime = 320;
@@ -76,7 +76,7 @@ public class FRMissiles {
                 }});
             }};
 
-            phaseMissle = new MissileUnitType("phase-missle"){{
+            phaseMissile = new MissileUnitType("phase-missile"){{
                 flying = true;
                 speed = 6.8f;
                 lifetime = 240;
@@ -129,7 +129,7 @@ public class FRMissiles {
                 }});
             }};
 
-            surgeMissle = new MissileUnitType("surge-missle"){{
+            surgeMissile = new MissileUnitType("surge-missile"){{
                 flying = true;
                 speed = 8;
                 lifetime = 240;
@@ -180,7 +180,7 @@ public class FRMissiles {
                 }});
             }};
 
-            plastMissle = new MissileUnitType("plast-missle"){{
+            plastMissile = new MissileUnitType("plast-missile"){{
                 flying = true;
                 speed = 6.8f;
                 lifetime = 240;
@@ -231,7 +231,7 @@ public class FRMissiles {
                 }});
             }};
 
-            tinyMissle = new MissileUnitType("tiny-missle"){{
+            tinyMissile = new MissileUnitType("tiny-missile"){{
                 flying = true;
                 speed = 6;
                 lifetime = 60;
@@ -250,7 +250,7 @@ public class FRMissiles {
                 }});
             }};
 
-            tinyMissle2 = new MissileUnitType("tiny-missle-2"){{
+            tinyMissile2 = new MissileUnitType("tiny-missile-2"){{
                 flying = true;
                 speed = 7;
                 lifetime = 60;
@@ -269,7 +269,7 @@ public class FRMissiles {
                 }});
             }};
 
-            tinyMissle3 = new MissileUnitType("tiny-missle-3"){{
+            tinyMissile3 = new MissileUnitType("tiny-missile-3"){{
                 flying = true;
                 speed = 6;
                 lifetime = 60;
@@ -288,7 +288,7 @@ public class FRMissiles {
                 }});
             }};
 
-            tinyMissle4 = new MissileUnitType("tini-missle-4"){{
+            tinyMissile4 = new MissileUnitType("tini-missile-4"){{
                 flying = true;
                 speed = 6f;
                 lifetime = 120;
