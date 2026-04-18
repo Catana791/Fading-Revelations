@@ -1,20 +1,12 @@
 package  fadingrevelations.content;
 
 import fadingrevelations.content.units.mothership.CulisetaUnit;
-import mindustry.type.UnitType;
+import fadingrevelations.content.units.t3.OnirionUnit;
 
 public class FRUnitTypes {
-    public static UnitType
-        nukeMissle,
-        phaseMissle,
-        plastMissle,
-        surgeMissle,
-        tinyMissle,
-        tinyMissle2,
-        tinyMissle3,
-        tinyMissle4;
 
-        public static void load(){
-            CulisetaUnit.load();
-        }
+    public static void load(){
+        CulisetaUnit.load();
+        OnirionUnit.load();
+    }
 }

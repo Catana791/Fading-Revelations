@@ -1,11 +1,14 @@
 package fadingrevelations.content;
 
 import fadingrevelations.content.units.FRMissiles;
+import mindustry.content.Fx;
+import mindustry.content.StatusEffects;
 import mindustry.entities.bullet.BasicBulletType;
 import mindustry.entities.bullet.BulletType;
 import mindustry.entities.bullet.MissileBulletType;
 import mindustry.entities.effect.ParticleEffect;
 import mindustry.entities.pattern.ShootSpread;
+import mindustry.gen.Sounds;
 import mindustry.type.Weapon;
 
 public class FRWeapons{
@@ -54,25 +57,35 @@ public class FRWeapons{
 
             largeOrb = new Weapon(){{
                 x = 0; y = 0;
-                reload = 180;
+                reload = 1;
                 mirror = false;
                 rotate = false;
-                //shootSound =
+                alwaysShooting = true;
+                ignoreRotation = true;
+                shootSound = Sounds.none;
                 shootCone = 60;
                 bullet = new BasicBulletType(3f, 425f){{
-                    //smokeEffect =
-                    //smokeEffect =  
+                    status = StatusEffects.none;
+                    statusDuration = 0f;
+                    speed = 0;
+                    instantDisappear = true;
+                    smokeEffect = Fx.none;
+                    shootEffect = Fx.none;
                     lifetime = 90;
                     pierce = true;
                     pierceBuilding = true;
                     hitSize = 32;
-                    knockback = -10;
+                    knockback = 0.3f;
+                    damage = 0;
+                    splashDamage = 11;
+                    splashDamageRadius = 40;
                     width = 32f; height = 32f;
                     sprite = "large-orb";
                     lightning = 4;
                     lightningLength = 9;
                     lightningDamage = 20f;
-                    //hitEffect = 
+                    hitEffect = Fx.none;
+                    despawnEffect = Fx.none;
                 }};
             }};
 
