@@ -180,6 +180,57 @@ public class FRMissiles {
                 }});
             }};
 
+            plastMissle = new MissileUnitType("plast-missle"){{
+                flying = true;
+                speed = 6.8f;
+                lifetime = 240;
+                //deathExplosionEffect =
+                trailColor = Color.valueOf("9cb664");
+                trailLength = 22;
+                weapons.add(new Weapon(){{
+                    shootCone = 360;
+                    mirror = false;
+                    reload = 1;
+                    shootOnDeath = true;
+                    shake = 8;
+                    bullet = new ExplosionBulletType(1800f, 60f){{
+                        hitColor = Color.valueOf("9cb664");
+                        collidesAir = true;
+                        collidesGround = false;
+                        buildingDamageMultiplier = 0;
+                        fragLifeMin = 0.1f;
+                        fragBullets = 7;
+                        fragBullet = new FlakBulletType(3.4f, 80f){{
+                            collidesAir = true;
+                            collidesGround = false;
+                            collidesTiles = false;
+                            buildingDamageMultiplier = 0;
+                            drag = 0.02f;
+                            //hitEffect =
+                            //despawnEffect =
+                            knockback = 0.8f;
+                            lifetime = 23;
+                            height = 18;
+                            width = 9;
+                            splashDamageRadius = 40;
+                            splashDamage = 80;
+                            backColor = Color.valueOf("9cb664");
+                            trailColor = Color.valueOf("9cb664");
+                            hitColor = Color.valueOf("9cb664");
+                            frontColor = Color.valueOf("ffffff");
+                            //smokeEffect =
+                            despawnShake = 5;
+                            lightRadius = 30;
+                            lightColor = Color.valueOf("9cb664");
+                            lightOpacity = 0.5f;
+                            trailLength = 20;
+                            trailWidth = 3.5f;
+                            //trailEffect = 
+                        }};
+                    }};
+                }});
+            }};
+
             tinyMissle = new MissileUnitType("tiny-missle"){{
                 flying = true;
                 speed = 6;
