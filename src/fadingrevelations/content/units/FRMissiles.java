@@ -129,6 +129,25 @@ public class FRMissiles {
                 }});
             }};
 
+            tinyMissle = new MissileUnitType("tiny-missle"){{
+                flying = true;
+                speed = 7;
+                lifetime = 60;
+                trailColor = Color.valueOf("cbd97f");
+                trailLength = 12;
+                drawCell = false;
+                weapons.add(new Weapon(){{
+                    shootCone = 360;
+                    mirror = false;
+                    reload = 1;
+                    shootOnDeath = true;
+                    shake = 2;
+                    bullet = new ExplosionBulletType(360f, 32f){{
+                        ammoMultiplier = 12;
+                    }};
+                }});
+            }};
+
             tinyMissle4 = new MissileUnitType("tini-missle-4"){{
                 flying = true;
                 speed = 6f;
