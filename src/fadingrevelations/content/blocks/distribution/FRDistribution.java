@@ -15,14 +15,14 @@ import mindustry.world.blocks.storage.StorageBlock;
 public class FRDistribution{
     public static Conveyor 
         sAConveyor,
-        tinyMD,
-        tBridge,
         tDistributor,
         tJunction,
         tRouter;
     public static ItemBridge
+        tBridge,
         sABridge;
     public static MassDriver
+        tinyMD,
         mAccelerator;
     public static StorageBlock
         depository;
@@ -115,6 +115,23 @@ public class FRDistribution{
                 Items.copper, 6,
                 Items.lead, 6,
                 Items.surgeAlloy, 4  
+            );
+        }};
+
+        tinyMD = new MassDriver("tiny-md"){{
+            localizedName = "Tiny Mass Driver";
+            description = "Short range item transport structure. Collects small batches of items and shoots them to other tiny mass drivers.";
+            health = 60;
+            itemCapacity = 20;
+            reload = 10f;
+            range = 88;
+            size = 1;
+            consumePower(0.333f);
+            category = Category.distribution;
+            requirements = ItemStack.with(
+                Items.copper, 75,
+                Items.lead, 50,
+                Items.titanium, 25
             );
         }};
     }};
