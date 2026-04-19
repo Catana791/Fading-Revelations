@@ -2,7 +2,7 @@ package fadingrevelations.content.blocks.distribution;
 
 import mindustry.world.blocks.distribution.Conveyor;
 
-public class SurgeAlloyConveyor{
+public class FRDistribution{
     public static Conveyor sAConveyor;
 
     public static void load(){{
@@ -13,7 +13,6 @@ public class SurgeAlloyConveyor{
             speed = 0.2f;
             health = 350;
             displayedSpeed = 22;
-            
         }};
     }};
 }
