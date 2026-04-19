@@ -134,5 +134,20 @@ public class FRDistribution{
                 Items.titanium, 25
             );
         }};
+
+        tBridge = new ItemBridge("titanium-bridge-conveyor"){{
+            localizedName = "Titanium Bridge Conveyor";
+            description = "Transports items over terrain or buildings. Faster than the regular bridge conveyor.";
+            health = 250;
+            range = 6;
+            transportTime = 4;
+            hasPower = false;
+            category = Category.distribution;
+            requirements = ItemStack.with(
+                Items.copper, 8,
+                Items.lead, 8,
+                Items.titanium, 8  
+            );
+        }};
     }};
 }
