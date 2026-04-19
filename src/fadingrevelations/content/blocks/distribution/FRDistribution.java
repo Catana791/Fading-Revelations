@@ -1,15 +1,18 @@
 package fadingrevelations.content.blocks.distribution;
 
+import arc.graphics.Color;
+import fadingrevelations.content.FRItems;
 import mindustry.content.Items;
+import mindustry.entities.effect.WaveEffect;
 import mindustry.type.Category;
 import mindustry.type.ItemStack;
 import mindustry.world.blocks.distribution.Conveyor;
+import mindustry.world.blocks.distribution.StackConveyor;
 import mindustry.world.blocks.storage.StorageBlock;
 
 public class FRDistribution{
     public static Conveyor 
         sAConveyor,
-        aMConveyor,
         mAccelerator,
         sABridge,
         tinyMD,
@@ -19,6 +22,8 @@ public class FRDistribution{
         tRouter;
     public static StorageBlock
         depository;
+    public static StackConveyor
+        aMConveyor;
 
     public static void load(){{
         sAConveyor = new Conveyor("surge-alloy-conveyor"){{
@@ -46,6 +51,33 @@ public class FRDistribution{
             );
         }};
 
-        
+        aMConveyor = new StackConveyor("amalgam-conveyor"){{
+            localizedName = "Amalgam Conveyor";
+            description = "Quickly transports items forward in larger batches, akin to the plastanium conveyor. Identical functionality.";
+            details = "Something's wrong with my copy of Factorio...";
+            category = Category.distribution;
+            health = 110;
+            speed = 0.09f;
+            itemCapacity = 20;
+            outputRouter = true;
+            glowColor = Color.valueOf("dbaf85");
+            requirements = ItemStack.with(
+              Items.graphite, 1,
+              Items.silicon, 1,
+              FRItems.steelAmalgam, 1  
+            );
+            loadEffect = new WaveEffect(){{
+                sizeFrom = 5;
+                sizeTo = 0;
+                colorFrom = Color.valueOf("bf683");
+                colorTo = Color.valueOf("a3506e");
+            }};
+            unloadEffect = new WaveEffect(){{
+                sizeFrom = 0;
+                sizeTo = 5;
+                colorFrom = Color.valueOf("a3506e");
+                colorTo = Color.valueOf("bf683");
+            }};
+        }};
     }};
 }
