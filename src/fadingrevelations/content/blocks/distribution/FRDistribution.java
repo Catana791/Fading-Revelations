@@ -8,24 +8,34 @@ import mindustry.type.Category;
 import mindustry.type.ItemStack;
 import mindustry.world.blocks.distribution.Conveyor;
 import mindustry.world.blocks.distribution.ItemBridge;
+import mindustry.world.blocks.distribution.Junction;
 import mindustry.world.blocks.distribution.MassDriver;
+import mindustry.world.blocks.distribution.Router;
 import mindustry.world.blocks.distribution.StackConveyor;
 import mindustry.world.blocks.storage.StorageBlock;
 
 public class FRDistribution{
     public static Conveyor 
-        sAConveyor,
+        sAConveyor;
+
+    public static Junction
+        tJunction;
+
+    public static Router
         tDistributor,
-        tJunction,
         tRouter;
+
     public static ItemBridge
         tBridge,
         sABridge;
+
     public static MassDriver
         tinyMD,
         mAccelerator;
+
     public static StorageBlock
         depository;
+
     public static StackConveyor
         aMConveyor;
 
@@ -149,5 +159,23 @@ public class FRDistribution{
                 Items.titanium, 8  
             );
         }};
+
+        tDistributor = new Router("titanium-distributor"){{
+            localizedName = "Titanium Distributor";
+            description = "Distributes input items to 7 output directions equally. Faster than the regular distributor.";
+            speed = 0.1f;
+            //dumpTime = 5;
+            health = 220;
+            itemCapacity = 20;
+            size = 2;
+            category = Category.distribution;
+            requirements = ItemStack.with(
+                Items.copper, 8,
+                Items.lead, 6,
+                Items.titanium, 4
+            );
+        }};
+
+
     }};
 }
