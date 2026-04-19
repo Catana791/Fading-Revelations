@@ -176,6 +176,19 @@ public class FRDistribution{
             );
         }};
 
+        tJunction = new Junction("titanium-junction"){{
+            localizedName = "Titanium Junction";
+            description = "Acts as a bridge for two crossing titanium conveyor belts.";
+            speed = 18;
+            health = 45;
+            size = 1;
+            category = Category.distribution;
+            requirements = ItemStack.with(
+                Items.copper, 6,
+                Items.titanium, 4  
+            );
+        }};
 
+        
     }};
 }
