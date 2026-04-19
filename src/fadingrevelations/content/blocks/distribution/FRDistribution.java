@@ -164,7 +164,7 @@ public class FRDistribution{
             localizedName = "Titanium Distributor";
             description = "Distributes input items to 7 output directions equally. Faster than the regular distributor.";
             speed = 0.1f;
-            //dumpTime = 5;
+            //dumpTime = 1;
             health = 220;
             itemCapacity = 20;
             size = 2;
@@ -189,6 +189,19 @@ public class FRDistribution{
             );
         }};
 
-        
+        tRouter = new Router("titanium-router"){{
+            localizedName = "Titanium Router";
+            description = "Distributes items to 3 output directions equally. Faster than the regular router.";
+            //dumpTime = 1;
+            speed = 0.1f;
+            health = 75;
+            itemCapacity = 20;
+            size = 1;
+            category = Category.distribution;
+            requirements = ItemStack.with(
+                Items.copper, 5,
+                Items.titanium, 2  
+            );
+        }};
     }};
 }
