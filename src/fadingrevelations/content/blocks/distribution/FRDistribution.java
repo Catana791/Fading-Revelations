@@ -7,6 +7,7 @@ import mindustry.entities.effect.WaveEffect;
 import mindustry.type.Category;
 import mindustry.type.ItemStack;
 import mindustry.world.blocks.distribution.Conveyor;
+import mindustry.world.blocks.distribution.ItemBridge;
 import mindustry.world.blocks.distribution.MassDriver;
 import mindustry.world.blocks.distribution.StackConveyor;
 import mindustry.world.blocks.storage.StorageBlock;
@@ -14,12 +15,13 @@ import mindustry.world.blocks.storage.StorageBlock;
 public class FRDistribution{
     public static Conveyor 
         sAConveyor,
-        sABridge,
         tinyMD,
         tBridge,
         tDistributor,
         tJunction,
         tRouter;
+    public static ItemBridge
+        sABridge;
     public static MassDriver
         mAccelerator;
     public static StorageBlock
@@ -98,6 +100,21 @@ public class FRDistribution{
                 Items.silicon, 110,
                 Items.titanium, 200,
                 Items.phaseFabric, 50
+            );
+        }};
+
+        sABridge = new ItemBridge("surge-bridge-conveyor"){{
+            localizedName = "Alloy Bridge Conveyor";
+            description = "Transports items over terrain or buildings. Faster than the titanium bridge conveyor.";
+            health = 250;
+            range = 6;
+            transportTime = 2f;
+            hasPower = false;
+            category = Category.distribution;
+            requirements = ItemStack.with(
+                Items.copper, 6,
+                Items.lead, 6,
+                Items.surgeAlloy, 4  
             );
         }};
     }};
