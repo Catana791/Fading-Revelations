@@ -7,19 +7,21 @@ import mindustry.entities.effect.WaveEffect;
 import mindustry.type.Category;
 import mindustry.type.ItemStack;
 import mindustry.world.blocks.distribution.Conveyor;
+import mindustry.world.blocks.distribution.MassDriver;
 import mindustry.world.blocks.distribution.StackConveyor;
 import mindustry.world.blocks.storage.StorageBlock;
 
 public class FRDistribution{
     public static Conveyor 
         sAConveyor,
-        mAccelerator,
         sABridge,
         tinyMD,
         tBridge,
         tDistributor,
         tJunction,
         tRouter;
+    public static MassDriver
+        mAccelerator;
     public static StorageBlock
         depository;
     public static StackConveyor
@@ -62,9 +64,9 @@ public class FRDistribution{
             outputRouter = true;
             glowColor = Color.valueOf("dbaf85");
             requirements = ItemStack.with(
-              Items.graphite, 1,
-              Items.silicon, 1,
-              FRItems.steelAmalgam, 1  
+                Items.graphite, 1,
+                Items.silicon, 1,
+                FRItems.steelAmalgam, 1  
             );
             loadEffect = new WaveEffect(){{
                 sizeFrom = 5;
@@ -78,6 +80,25 @@ public class FRDistribution{
                 colorFrom = Color.valueOf("a3506e");
                 colorTo = Color.valueOf("bf683");
             }};
+        }};
+
+        mAccelerator = new MassDriver("mass-accelerator"){{
+            localizedName = "Mass Accelerator";
+            description = "Long-range item transport structure. Collects large batches of items and shoots them to other mass accelerators.";
+            range = 600f;
+            reload = 120f;
+            itemCapacity = 300;
+            size = 4;
+            health = 720;
+            consumesPower = true;
+            consumePower(3.333f);
+            category = Category.distribution;
+            requirements = ItemStack.with(
+                Items.lead, 200,
+                Items.silicon, 110,
+                Items.titanium, 200,
+                Items.phaseFabric, 50
+            );
         }};
     }};
 }
